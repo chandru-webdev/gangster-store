@@ -17,7 +17,7 @@ This project is a modern frontend application developed using a component-based 
 - Maintainable and scalable frontend structure                             
 
 ## 🛠️ Tech Stack
-
+          
 | Technology | Purpose |
 |---|---|
 | React | User interface development |
