@@ -1,3 +1,4 @@
+//this is a comand for
 import type { Config } from "tailwindcss";
 
 export default {
